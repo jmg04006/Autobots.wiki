@@ -23,6 +23,7 @@
 1. click on ctrl+c to stop the code 
 
 ## Transfer Data from the rpi to a computer 
+The command below should be run on the host terminal. 
 `rsync -rv USERNAME@IP_ADDRESS:~/REPOSITORY_NAME/train_and_deploy/data/DATA_FOLDER_NAME PATH_ON_THE_COMPUTER`
 
 # Train (On host machine)
