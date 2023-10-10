@@ -30,6 +30,7 @@ The command below should be run on the host terminal.
 # Train (On host machine)
 1. Open the train.py script 
 1. Change the Folder name on line 101 in the script 
+1. Change the Folder name on line 102 in the script
 1. Run the script 
 
 ## Transfer Model to RPi 
