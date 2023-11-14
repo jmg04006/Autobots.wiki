@@ -33,7 +33,7 @@ The command below should be run on the host terminal.
 1. Change the Folder name on line 102 in the script
 1. Run the script 
 
-## Transfer Model to RPi 
+## Transfer Model to RPi (Use host terminal)
 `rsync -rv /REPOSITORY_PATH/train_and_deploy/TRAINED_DATA_NAME.pth USERNAME@IP_ADDRESS:~/REPOSITORY_NAME/train_and_deploy/models/`
 
 # Run autopilot (On Raspberry Pi)
