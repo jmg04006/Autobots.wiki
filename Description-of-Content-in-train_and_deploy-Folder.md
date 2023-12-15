@@ -1,0 +1,10 @@
+### Contents of the _train_and_deploy_ Folder
+This _train_and_deploy_ folder contains all of the software for our autonomous vehicle, including:
+- [config.json](https://github.com/willward20/WHAM/blob/main/train_and_deploy/config.json) - Limits the vehicle's maximum throttle and defines the vehicle's steering trim.
+- [camera_joystick.py](https://github.com/jmg04006/Autobots/blob/main/train_and_deploy/components_tests/camera_joystick.py), [joystick_servo.py](https://github.com/jmg04006/Autobots/blob/main/train_and_deploy/components_tests/joystick_servo.py), and [motor_joystick.py](https://github.com/jmg04006/Autobots/blob/main/train_and_deploy/components_tests/motor_joystick.py) - Makes sure the joytick works in conjunction with the motor, servo, and camera individually.
+- [servoCalibration.py](https://github.com/jmg04006/Autobots/blob/main/train_and_deploy/components_tests/servoCalibration.py) - Ensures the servo is calibrated correctly.
+- [collect_data_autobots.py](https://github.com/jmg04006/Autobots/blob/main/train_and_deploy/collect_data_autobots.py) - Allows the robot to be driven manually while collecting throttle, steering, and image data; 
+- [train.py](https://github.com/willward20/WHAM/blob/main/train_and_deploy/train.py) - Trains a convolutional nerual network using PyTorch and generates a .pth autopilot file containing the trained parameters 
+- [autopilot_autobots.py](https://github.com/jmg04006/Autobots/blob/main/train_and_deploy/autopilot_autobots.py) - Allows the robot to be driven autonomously by using a trained model to make predictions about throttle and steering values based off of incoming image data; 
+- [cnn_network.py](https://github.com/willward20/WHAM/blob/main/train_and_deploy/cnn_network.py) - Defines the neural network architectures accessed by the train.py and autopilot.py scripts.;
+-  [teleop_js_autobots.py](https://github.com/jmg04006/Autobots/blob/main/train_and_deploy/teleop_js_autobots.py) - Combines the components' test scripts to create script to manually drive the robot.
